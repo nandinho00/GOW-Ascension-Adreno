@@ -1,0 +1,3 @@
+org.gowatest.android:mipmap/ic_launcher = 0x7f030000
+org.gowatest.android:string/app_name = 0x7f040006
+org.gowatest.android:style/Player = 0x7f050000

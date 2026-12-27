@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.gowatest.android" android:versionCode="6" android:versionName="1.0.0-NandoLauncher5-TEST">
+  <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35"/>
+  <uses-feature android:name="android.hardware.vulkan.version" android:version="0x400000" android:required="true"/>
+  <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+  <application android:name="org.gowaport.android.NandoApplication" android:label="Ascension Adreno" android:icon="@mipmap/ic_launcher" android:debuggable="true" android:allowBackup="false" android:largeHeap="true" android:extractNativeLibs="true">
+    <activity android:name="org.gowaport.android.MainActivity" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden"/>
+    <activity android:name="org.gowaport.android.HomeActivity" android:exported="false" android:screenOrientation="sensorLandscape" android:theme="@style/Player" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|keyboard|navigation"/>
+    <activity android:name="org.gowaport.android.SettingsActivity" android:exported="false" android:screenOrientation="sensorLandscape" android:theme="@style/Player" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|keyboard|navigation"/>
+    <activity android:name="org.gowaport.android.NandoActivity" android:exported="false" android:theme="@android:style/Theme.Material.NoActionBar" android:configChanges="orientation|screenSize|keyboardHidden"/>
+    <activity-alias android:name="org.gowaport.android.Start" android:exported="true" android:targetActivity="org.gowaport.android.NandoActivity"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+    <activity android:name="org.gowaport.android.GameActivity" android:exported="false" android:process=":runtime" android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|keyboard|navigation|uiMode|density"/>
+    <service android:name="org.gowaport.android.RuntimeService" android:exported="false" android:process=":runtime"/>
+  </application>
+</manifest>
+
+
